@@ -1,0 +1,23 @@
+{
+  "id": "spring-vue3-claude-plugin",
+  "name": "Spring Boot 3 + Vue 3 Plugin",
+  "version": "1.0.0",
+  "description": "Professional Claude Code plugin for Spring Boot 3 + Vue 3 full-stack development",
+  "author": "Spring Vue3 Plugin Team",
+  "license": "MIT",
+  "homepage": "https://github.com/your-org/spring-vue3-claude-plugin",
+  "claude": {
+    "minVersion": "2.1.0"
+  },
+  "capabilities": [
+    "code-review",
+    "api-design",
+    "architecture-guidance",
+    "security-audit"
+  ],
+  "techStack": {
+    "backend": "Spring Boot 3 + MyBatis-Plus + Redis + Elasticsearch",
+    "frontend": "Vue 3 + Element Plus + Pinia",
+    "realtime": "WebSocket"
+  }
+}

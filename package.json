@@ -1,0 +1,57 @@
+{
+  "name": "spring-vue3-claude-plugin",
+  "version": "1.0.0",
+  "description": "Claude Code plugin for Spring Boot 3 + Vue 3 full-stack development",
+  "keywords": [
+    "spring-boot",
+    "vue3",
+    "mybatis-plus",
+    "websocket",
+    "elasticsearch",
+    "claude-code",
+    "claude-plugin"
+  ],
+  "author": "Spring Vue3 Plugin Team",
+  "license": "MIT",
+  "claude": {
+    "minVersion": "2.1.0",
+    "capabilities": [
+      "agents",
+      "skills",
+      "rules",
+      "hooks",
+      "mcp"
+    ]
+  },
+  "modules": {
+    "agents": 5,
+    "skills": 6,
+    "rules": 8,
+    "hooks": 3,
+    "mcpServers": 1
+  },
+  "techStack": {
+    "backend": {
+      "framework": "Spring Boot 3.5.0",
+      "language": "Java 17",
+      "orm": "MyBatis-Plus",
+      "database": "MySQL",
+      "cache": "Redis",
+      "search": "Elasticsearch",
+      "security": "Spring Security + JWT",
+      "websocket": "Spring WebSocket"
+    },
+    "frontend": {
+      "framework": "Vue 3",
+      "ui": "Element Plus",
+      "state": "Pinia",
+      "router": "Vue Router",
+      "build": "Vite",
+      "http": "Axios"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/spring-vue3-claude-plugin"
+  }
+}

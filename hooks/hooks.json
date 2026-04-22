@@ -1,0 +1,46 @@
+{
+  "hooks": [
+    {
+      "name": "post-edit-controller",
+      "description": "编辑 Controller 后提示同步前端 API",
+      "matcher": {
+        "tool": "Edit",
+        "pattern": "Controller\\.java$"
+      },
+      "hooks": [
+        {
+          "type": "notification",
+          "message": "⚠️ Controller 已修改，建议检查前端 API (frontend/src/api/) 是否需要更新"
+        }
+      ]
+    },
+    {
+      "name": "post-edit-java",
+      "description": "编辑 Java 文件后提示编译验证",
+      "matcher": {
+        "tool": "Edit",
+        "pattern": "\\.java$"
+      },
+      "hooks": [
+        {
+          "type": "notification",
+          "message": "💡 Java 文件已修改，建议运行 cd backend && mvn compile 验证编译"
+        }
+      ]
+    },
+    {
+      "name": "post-edit-vue",
+      "description": "编辑 Vue 文件后提示构建验证",
+      "matcher": {
+        "tool": "Edit",
+        "pattern": "\\.vue$"
+      },
+      "hooks": [
+        {
+          "type": "notification",
+          "message": "💡 Vue 文件已修改，建议运行 cd frontend && npm run build 验证构建"
+        }
+      ]
+    }
+  ]
+}
